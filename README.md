@@ -1,2 +1,2 @@
 # daily_practice
-一个专门记录日常代码练习，以及复现好的代码的repository
+存一些日常用代码
